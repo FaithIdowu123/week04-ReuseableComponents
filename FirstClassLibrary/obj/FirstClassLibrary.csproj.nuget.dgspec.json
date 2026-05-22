@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\HP\\Desktop\\School\\CSE325\\week04\\FirstClassLibrary\\FirstClassLibrary.csproj": {}
+    "C:\\Users\\HP\\Desktop\\School\\CSE325\\week04-ReuseableComponents\\FirstClassLibrary\\FirstClassLibrary.csproj": {}
   },
   "projects": {
-    "C:\\Users\\HP\\Desktop\\School\\CSE325\\week04\\FirstClassLibrary\\FirstClassLibrary.csproj": {
+    "C:\\Users\\HP\\Desktop\\School\\CSE325\\week04-ReuseableComponents\\FirstClassLibrary\\FirstClassLibrary.csproj": {
       "version": "0.1.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\HP\\Desktop\\School\\CSE325\\week04\\FirstClassLibrary\\FirstClassLibrary.csproj",
+        "projectUniqueName": "C:\\Users\\HP\\Desktop\\School\\CSE325\\week04-ReuseableComponents\\FirstClassLibrary\\FirstClassLibrary.csproj",
         "projectName": "My.FirstClassLibrary",
-        "projectPath": "C:\\Users\\HP\\Desktop\\School\\CSE325\\week04\\FirstClassLibrary\\FirstClassLibrary.csproj",
+        "projectPath": "C:\\Users\\HP\\Desktop\\School\\CSE325\\week04-ReuseableComponents\\FirstClassLibrary\\FirstClassLibrary.csproj",
         "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\HP\\Desktop\\School\\CSE325\\week04\\FirstClassLibrary\\obj\\",
+        "outputPath": "C:\\Users\\HP\\Desktop\\School\\CSE325\\week04-ReuseableComponents\\FirstClassLibrary\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\HP\\AppData\\Roaming\\NuGet\\NuGet.Config"
